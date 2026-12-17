@@ -11,10 +11,12 @@ Welcome to my academic portfolio! I am a Digital Marketing student interested in
 - **Matriculation (Biology)** – Al Hameed Secondary School (2023), Grade A+
 
 ## Curricular Activities
-- Academic presentations
-- Group assignments and collaborative learning
-- Classroom discussions and academic activities
-- actively participation in universities events
+
+- Delivered academic presentations on various topics.
+- Participated in group assignments and collaborative academic activities.
+- Participated in a Civic Community Service Project involving donation collection for public service initiatives.
+- Took part in a Beach Cleaning Activity to promote environmental awareness and community responsibility.
+- Actively engaged in classroom discussions and practical learning activities.
 
 ## Skills
 - Digital Marketing
