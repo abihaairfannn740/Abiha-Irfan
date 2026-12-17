@@ -29,8 +29,11 @@ Welcome to my academic portfolio! I am a Digital Marketing student interested in
 - Time Management
 - Problem Solving
 
-## Internship
-- Internship experience: Nill
+## Internship & Professional Development
+
+- Currently seeking internship opportunities in Digital Marketing.
+- Interested in gaining practical experience in SEO, Social Media Marketing, and Content Marketing.
+- Eager to learn through real-world projects and professional training.
 
 ## Projects
 - SEO Blog Writing
