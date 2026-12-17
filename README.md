@@ -19,18 +19,22 @@ Welcome to my academic portfolio! I am a Digital Marketing student interested in
 - Actively engaged in classroom discussions and practical learning activities.
 
 ## Skills
+
 - Digital Marketing
 - Social Media Management
-- Search Engine Optimization (SEO)
 - Content Creation
+- SEO Blog Writing
 - Keyword Research
-- Blog Writing
+- SEO Fundamentals
 - Canva
 - Communication
 - Teamwork
 - Time Management
 - Problem Solving
+- Presentation Skills
+- Community Engagement
 
+  
 ## Internship & Professional Development
 
 - Currently seeking internship opportunities in Digital Marketing.
@@ -38,9 +42,26 @@ Welcome to my academic portfolio! I am a Digital Marketing student interested in
 - Eager to learn through real-world projects and professional training.
 
 ## Projects
-- SEO Blog Writing
-- Social Media Content Creation
-- Digital Marketing Academic Assignments
+
+### 1. Civic Community Service Project
+- Participated in a community service initiative.
+- Contributed to donation collection for public service activities.
+- Developed teamwork, communication, and community engagement skills.
+
+### 2. Beach Cleaning Activity
+- Participated in a beach cleaning activity.
+- Contributed to environmental cleanliness and awareness.
+- Worked collaboratively as part of a team.
+
+### 3. SEO Blog Writing
+- Write blogs as part of Digital Marketing coursework.
+- Practice SEO-friendly headings and keyword integration.
+- Focus on content structure, readability, and search engine optimization.
+
+### 4. Instagram Content Creation
+- Manage a personal content-focused Instagram page.
+- Create and plan social media content.
+- Explore audience engagement and content marketing strategies.
 
 ## Career Interests
 - SEO
