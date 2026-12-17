@@ -1,2 +1,47 @@
 # Abiha-Irfan
-My Academic CV and Digital Marketing Portfolio
+### Digital Marketing Student | Hamdard University
+
+Welcome to my academic portfolio! I am a Digital Marketing student interested in SEO, content marketing, social media management, and digital branding.
+
+## Education
+- **BS Digital Marketing** – Hamdard University, Main Campus 
+- Current Semester: 3rd Semester
+- GPA: 3.40
+- **Intermediate (Computer Science)** – Sir Syed College (2025)
+- **Matriculation (Biology)** – Al Hameed Secondary School (2023), Grade A+
+
+## Curricular Activities
+- Academic presentations
+- Group assignments and collaborative learning
+- Classroom discussions and academic activities
+- actively participation in universities events
+
+## Skills
+- Digital Marketing
+- Social Media Management
+- Search Engine Optimization (SEO)
+- Content Creation
+- Keyword Research
+- Blog Writing
+- Canva
+- Communication
+- Teamwork
+- Time Management
+- Problem Solving
+
+## Internship
+- Internship experience: Nill
+
+## Projects
+- SEO Blog Writing
+- Social Media Content Creation
+- Digital Marketing Academic Assignments
+
+## Career Interests
+- SEO
+- Content Marketing
+- Social Media Marketing
+- Digital Branding
+
+---
+*Academic Portfolio | 2026*
